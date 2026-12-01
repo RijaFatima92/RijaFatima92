@@ -96,7 +96,6 @@ Developed a data analysis application to explore city-wise COVID-19 data in Paki
 - Statistical summaries and probability analysis
 - Interactive charts and data exploration
 
-> Add links to your actual GitHub repositories under each project when they are ready.
 
 ---
 
